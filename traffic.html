@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Feu tricolore</title>
+    <style>
+        .traffic-light {
+            width: 80px;
+            background: #333;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .light {
+            width: 60px;
+            height: 60px;
+            background: #555;
+            border-radius: 50%;
+            margin: 10px auto;
+        }
+
+        .red.active {
+            background: red;
+        }
+
+        .yellow.active {
+            background: yellow;
+        }
+
+        .green.active {
+            background: green;
+        }
+
+    </style>
+</head>
+<body>
+
+<h2>Traffic Light</h2>
+
+<div class="traffic-light">
+    <div class="light red"></div>
+    <div class="light yellow"></div>
+    <div class="light green"></div>
+</div>
+
+<button id="start">Start</button>
+<button id="stop">Stop</button>
+
+<script src="traffic.js"></script>
+</body>
+</html>
